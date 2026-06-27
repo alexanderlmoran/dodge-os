@@ -1,0 +1,33 @@
+{
+  "vehicle": {
+    "name": "2021 Charger SXT",
+    "year": 2021,
+    "make": "Dodge",
+    "model": "Charger",
+    "trim": "SXT",
+    "engine": "3.6L Pentastar V6",
+    "drivetrain": "RWD",
+    "obd_adapter": "OBDLink MX+"
+  },
+  "source_note": "Confirmable seed for 2021 Charger SXT 3.6 Pentastar. Severe-service + known oil-consumption tuning. Verify each value against the owner's manual / FCA schedule before trusting.",
+  "items": [
+    { "key": "engine_oil",        "label": "Engine oil & filter",                "category": "fluids",     "interval_miles": 5000,   "interval_months": 6,   "severity_weight": 9, "note": "Tighter than OLM max due to oil consumption; correct 0W-20 spec. Verify." },
+    { "key": "oil_level_check",   "label": "Oil level check",                    "category": "fluids",     "interval_miles": 1000,   "interval_months": 1,   "severity_weight": 8, "note": "Consumption watch — check level often; log qts added." },
+    { "key": "tire_rotation",     "label": "Tire rotation",                      "category": "tires",      "interval_miles": 6000,   "interval_months": 6,   "severity_weight": 5, "note": "Pair with oil change." },
+    { "key": "tire_condition",    "label": "Tire tread / pressure / age",        "category": "tires",      "interval_miles": 6000,   "interval_months": 6,   "severity_weight": 6, "note": "Tread + DOT age; replace ~6 yr regardless of tread." },
+    { "key": "cabin_filter",      "label": "Cabin air filter",                   "category": "inspection", "interval_miles": 15000,  "interval_months": 12,  "severity_weight": 3, "note": "Sooner in dusty/humid climates." },
+    { "key": "engine_air_filter", "label": "Engine air filter",                  "category": "engine",     "interval_miles": 30000,  "interval_months": 36,  "severity_weight": 4, "note": "Inspect at each oil change." },
+    { "key": "brake_fluid",       "label": "Brake fluid",                        "category": "brakes",     "interval_miles": 30000,  "interval_months": 24,  "severity_weight": 8, "note": "DOT4; moisture-driven — time matters more than miles." },
+    { "key": "brake_pads",        "label": "Brake pads / rotors",                "category": "brakes",     "interval_miles": 6000,   "interval_months": 6,   "severity_weight": 8, "note": "Condition-based; inspect each rotation." },
+    { "key": "coolant",           "label": "Engine coolant (OAT)",               "category": "fluids",     "interval_miles": 100000, "interval_months": 60,  "severity_weight": 7, "note": "FCA OAT long-life. Verify spec — don't mix coolant types." },
+    { "key": "trans_fluid",       "label": "Transmission fluid (8-spd auto)",    "category": "fluids",     "interval_miles": 60000,  "interval_months": 96,  "severity_weight": 7, "note": "FCA 'fill for life'; severe-service ~60k. Correct ZF-spec fluid." },
+    { "key": "spark_plugs",       "label": "Spark plugs",                        "category": "engine",     "interval_miles": 100000, "interval_months": 120, "severity_weight": 5, "note": "Long-life iridium; VERIFY — specs vary." },
+    { "key": "pcv_system",        "label": "PCV system inspect (oil-consumption)","category": "engine",    "interval_miles": 30000,  "interval_months": 24,  "severity_weight": 7, "note": "Integrated PCV in valve cover — known Pentastar oil-consumption cause." },
+    { "key": "oil_filter_housing","label": "Oil filter housing / cooler seals",  "category": "engine",     "interval_miles": 60000,  "interval_months": 60,  "severity_weight": 6, "note": "Known external-leak point; inspect for seepage." },
+    { "key": "serpentine_belt",   "label": "Serpentine belt",                    "category": "engine",     "interval_miles": 90000,  "interval_months": 84,  "severity_weight": 4, "note": "Inspect for cracks/glazing." },
+    { "key": "water_pump",        "label": "Water pump",                         "category": "engine",     "interval_miles": 100000, "interval_months": 120, "severity_weight": 6, "note": "Pentastar wear item; inspect for weep." },
+    { "key": "battery",           "label": "12V battery",                        "category": "electrical", "interval_miles": null,   "interval_months": 48,  "severity_weight": 6, "note": "Age-based; test annually after 3 yr. Heat shortens life." },
+    { "key": "wiper_blades",      "label": "Wiper blades",                       "category": "inspection", "interval_miles": null,   "interval_months": 12,  "severity_weight": 2, "note": "" },
+    { "key": "differential_fluid","label": "Rear differential fluid",            "category": "fluids",     "interval_miles": 60000,  "interval_months": null,"severity_weight": 4, "note": "RWD; severe-service. Verify need." }
+  ]
+}

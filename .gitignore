@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# secrets / env
+.env
+.env.local
+.env.*.local
+
+# python BLE tool venv
+.bleakenv/
+
+# auto-import drop folder (your trip logs — personal)
+imports/
+
+# ── personal data — NEVER commit (this repo is intended to go public) ──
+# Your actual car lives in the local DB + the private/ setup scripts (VIN, spending,
+# financials, loan). The app code is generic; your data stays here, untracked.
+data/
+private/
+!data/.gitkeep
